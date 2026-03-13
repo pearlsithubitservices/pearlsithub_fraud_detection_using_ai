@@ -1,0 +1,65 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply bg-slate-950 text-slate-100 antialiased;
+  }
+
+  body {
+    @apply min-h-screen;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    @apply w-1.5;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-slate-900;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-slate-600 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-slate-500;
+  }
+}
+
+@layer components {
+
+  /* Glassmorphism card surface */
+  .glass-card {
+    @apply bg-slate-800/60 backdrop-blur-sm border border-slate-700/50 rounded-2xl;
+  }
+
+  /* Input field */
+  .field-input {
+    @apply w-full bg-slate-900/80 border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500/50 transition-colors duration-150;
+  }
+
+  /* Label */
+  .field-label {
+    @apply block text-xs font-medium text-slate-400 mb-1;
+  }
+
+  /* Section toggle button */
+  .section-toggle {
+    @apply flex items-center justify-between w-full px-4 py-3 bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700/60 rounded-xl text-sm font-semibold text-slate-300 transition-all duration-200 cursor-pointer select-none;
+  }
+
+  /* Primary action button */
+  .btn-primary {
+    @apply flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-500 active:bg-indigo-700 text-white font-semibold px-6 py-3 rounded-xl transition-all duration-200 shadow-lg shadow-indigo-900/40 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:bg-indigo-600;
+  }
+
+  /* Sample preset button */
+  .btn-preset {
+    @apply flex-1 px-4 py-2.5 rounded-xl text-sm font-semibold border transition-all duration-200 cursor-pointer;
+  }
+}
